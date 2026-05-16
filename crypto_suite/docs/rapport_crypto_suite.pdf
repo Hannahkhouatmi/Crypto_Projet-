@@ -1,0 +1,135 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 1580 >>
+stream
+BT
+/F1 11 Tf
+50 800 Td
+14 TL
+(Crypto Suite - Rapport technique detaille) Tj
+T*
+(Application desktop de cryptographie appliquee, attaques pedagogiques et benchmarks.) Tj
+T*
+() Tj
+T*
+() Tj
+T*
+(1. Objectif) Tj
+T*
+() Tj
+T*
+(Crypto Suite est une application desktop Python 3.10+ destinee a la demonstration de cryptograp) Tj
+T*
+() Tj
+T*
+(2. Architecture) Tj
+T*
+() Tj
+T*
+(Le projet separe strictement la logique metier et la GUI. Les modules `classical`, `symmetric`,) Tj
+T*
+() Tj
+T*
+(3. Choix cryptographiques) Tj
+T*
+() Tj
+T*
+(AES, RSA, DH, ECC, DSA et ECDSA s'appuient sur `cryptography` ou `pycryptodome`. Les modes mode) Tj
+T*
+() Tj
+T*
+(4. Fonctionnalites GUI) Tj
+T*
+() Tj
+T*
+(L'application fournit un dashboard dark mode, une sidebar par categories, des zones de saisie e) Tj
+T*
+() Tj
+T*
+(5. Attaques demontrees) Tj
+T*
+() Tj
+T*
+(Le brute force Cesar montre l'espace de cles reduit. L'analyse frequentielle et Kasiski exposen) Tj
+T*
+() Tj
+T*
+(6. Communication securisee) Tj
+T*
+() Tj
+T*
+(Le chat TCP utilise sockets et threading. Les messages sont proteges par AES-GCM. Le prototype ) Tj
+T*
+() Tj
+T*
+(7. Vote electronique) Tj
+T*
+() Tj
+T*
+(Le mini systeme de vote anonymise les electeurs par HMAC et empeche un double vote simple. Il f) Tj
+T*
+() Tj
+T*
+(8. Securite operationnelle) Tj
+T*
+() Tj
+T*
+(Les cles sont generees avec des sources cryptographiquement sures. Les signatures verifient l'i) Tj
+T*
+() Tj
+T*
+(9. Limites) Tj
+T*
+() Tj
+T*
+(Le projet est educatif et non certifie. Les algorithmes rares non disponibles dans PyCryptodome) Tj
+T*
+() Tj
+T*
+(10. Conclusion) Tj
+T*
+() Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 144 >>
+stream
+BT
+/F1 11 Tf
+50 800 Td
+14 TL
+(Crypto Suite constitue une base solide pour une soutenance universitaire et un portfolio. Elle ) Tj
+T*
+() Tj
+T*
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000296 00000 n 
+0000001928 00000 n 
+0000002103 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2298
+%%EOF
